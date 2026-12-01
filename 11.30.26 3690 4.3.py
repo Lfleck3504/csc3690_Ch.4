@@ -23,9 +23,9 @@ data = data.drop(columns=["name"])
 data = pd.get_dummies(data, drop_first=True)
 X = data.drop(columns=["selling_price"])
 y = data["selling_price"]
-#Split Dataset (80% Training, 20% Testing)
+#Split Dataset (70% Training, 30% Testing)
 XTrain, XTest, yTrain, yTest = train_test_split(
-    X, y, test_size=0.11302026, random_state=3690
+    X, y, test_size=0.3, random_state=3690
 )
 
 model = LinearRegression()
